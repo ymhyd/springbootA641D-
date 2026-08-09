@@ -1,5 +1,3 @@
-# springbootA641D-
-springbootA641D 物流管理平台
 ## 源码问题查看主页咨询
 
 ### 一、关键词
